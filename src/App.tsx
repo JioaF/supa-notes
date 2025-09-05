@@ -1,5 +1,5 @@
 import './App.css'
-import { supabase } from './config/supabaseClient'
+import supabase from './config/supabaseClient'
 
 function App() {
   // const [count, setCount] = useState(0)
